@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "schematicmod",
+  "version": "${version}",
+  "name": "Schematic Mod",
+  "description": "Upload schematic files, load them from a menu and see them as real blocks fixed in the world (client-side only).",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["schematicmod.mixins.json"],
+  "entrypoints": {
+    "client": ["com.schematicmod.SchematicModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
